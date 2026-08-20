@@ -48,7 +48,7 @@ HTML = """
 <body>
     <div class="card">
         <h1>👋 Hola Mundo</h1>
-        <p>Aplicación desplegada con CI/CD</p>
+        <p>Aplicación desplegada con CI/CD 🚀</p>
         <span class="badge">Docker + GitHub Actions + Render</span>
     </div>
 </body>
